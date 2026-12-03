@@ -1,7 +1,10 @@
+import os
 import re
 import requests
+from dotenv import load_dotenv
 
-API_KEY = "gsk_YOUR_GROQ_KEY_HERE"
+load_dotenv()
+API_KEY = os.getenv("GROQ_API_KEY")
 
 url = "https://api.groq.com/openai/v1/models"
 
